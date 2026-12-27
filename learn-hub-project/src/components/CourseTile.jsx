@@ -2,7 +2,7 @@ import BannerImage from "../images/Banner.svg";
 
 export function Navbar() {
   return (
-    <nav className="navbar catalog-nav" aria-label="Main navigation">
+    <nav className="navbar catalog-nav">
       <div className="navbar-brand">
         <div className="navbar-item brand">
           <span className="brand-icon">🎓</span> LearnHub
